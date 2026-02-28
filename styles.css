@@ -1,0 +1,108 @@
+.ytm-ocl-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s, opacity 0.2s;
+    color: var(--ytmusic-text-secondary);
+    z-index: 1000;
+    vertical-align: middle;
+}
+
+.ytm-ocl-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    color: #fff;
+}
+
+.ytm-ocl-btn svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+.ytm-ocl-player-btn {
+    margin-left: 8px;
+}
+
+.ytm-ocl-list-btn {
+    width: 36px;
+    height: 36px;
+    padding: 6px;
+    margin-right: 4px;
+    position: relative;
+    flex-shrink: 0;
+
+    opacity: 0;
+}
+
+.ytm-ocl-list-btn svg {
+    width: 22px;
+    height: 22px;
+}
+
+ytmusic-responsive-list-item-renderer:hover .ytm-ocl-list-btn,
+ytmusic-player-queue-item:hover .ytm-ocl-list-btn,
+ytmusic-list-item-renderer:hover .ytm-ocl-list-btn {
+    opacity: 1;
+}
+
+.ytm-ocl-card-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    opacity: 0;
+    width: 32px;
+    height: 32px;
+    padding: 6px;
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.ytm-ocl-card-btn:hover {
+    background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.ytm-ocl-card-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+ytmusic-two-row-item-renderer:hover .ytm-ocl-card-btn,
+ytmusic-mvt-item-renderer:hover .ytm-ocl-card-btn {
+    opacity: 1;
+}
+
+ytmusic-two-row-item-renderer .image-wrapper,
+ytmusic-mvt-item-renderer .image-wrapper {
+    position: relative;
+    display: block;
+}
+
+.ytm-ocl-toast {
+    position: fixed;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: 99999;
+    pointer-events: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    font-family: Roboto, Noto Naskh Arabic UI, Arial, sans-serif;
+    white-space: nowrap;
+}
+
+.ytm-ocl-toast.show {
+    opacity: 1;
+}

@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "YTM OneClick Link",
+    "version": "1.0",
+    "description": "Youtube MusicでワンクリックでYoutubeのリンクをコピーします。",
+    "permissions": [
+        "clipboardWrite"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://music.youtube.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "styles.css"
+            ]
+        }
+    ]
+}
